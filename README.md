@@ -4,10 +4,10 @@ Plataforma centralizada para monitoramento de serviços fiscais (SEFAZ), replica
 
 ---
 
-**Última Versão:** \1.0.51\  
-**Data de Publicação:** 06/11/2026 14:35  
+**Última Versão:** `v1.0.52`  
+**Data de Publicação:** 02/12/2026 11:28  
 
-[⬇️ Baixar Pacote Completo (v1.0.51)](https://github.com/gabriel-l96/ReportRepositories-Releases/releases/download/v1.0.51/ReportRepositories_v1.0.51.zip) · [📋 Histórico de Versões](https://github.com/gabriel-l96/ReportRepositories-Releases/releases)
+[⬇️ Baixar Pacote Completo (v1.0.52)](https://github.com/gabriel-l96/ReportRepositories-Releases/releases/download/v1.0.52/ReportRepositories_v1.0.52.zip) · [📋 Histórico de Versões](https://github.com/gabriel-l96/ReportRepositories-Releases/releases)
 
 ---
 
@@ -52,25 +52,25 @@ Plataforma centralizada para monitoramento de serviços fiscais (SEFAZ), replica
 ---
 
 ## 💻 Arquitetura e Serviços
-- **Web (Frontend):** ASP.NET Core Razor Pages (Porta padrão: \8000\)
-- **API (Backend):** ASP.NET Core Minimal APIs / EF Core (Porta padrão: \5075\)
-- **Deploy Nativo:** Execução como Windows Services (\ReportRepositories\ e \ReportRepositoriesApi\).
+- **Web (Frontend):** ASP.NET Core Razor Pages (Porta padrão: `8000`)
+- **API (Backend):** ASP.NET Core Minimal APIs / EF Core (Porta padrão: `5075`)
+- **Deploy Nativo:** Execução como Windows Services (`ReportRepositories` e `ReportRepositoriesApi`).
 
 ---
 
 ## 🛠️ Instalação Rápida
-1. Baixe o pacote \ReportRepositories_v1.0.51.zip\ e extraia na máquina de destino.
-2. Execute \scripts\instalar.bat\ como **Administrador**.
+1. Baixe o pacote `ReportRepositories_v1.0.52.zip` e extraia na máquina de destino.
+2. Execute `scripts\instalar.bat` como **Administrador**.
 3. Ajuste as conexões e chaves nos arquivos:
-   - \C:\ReportRepositories\Api\appsettings.Production.json\
-   - \C:\ReportRepositories\Web\appsettings.Production.json\
+   - `C:\ReportRepositories\Api\appsettings.Production.json`
+   - `C:\ReportRepositories\Web\appsettings.Production.json`
 4. Reinicie os serviços no Windows:
-   \\\cmd
+   ```cmd
    sc stop ReportRepositoriesApi && sc start ReportRepositoriesApi
    sc stop ReportRepositories && sc start ReportRepositories
-   \\\
+   ```
 
 ## 🔑 Credenciais Iniciais Padrão
-- **Usuário:** \dmin\
-- **Senha:** \123456\
+- **Usuário:** `admin`
+- **Senha:** `123456`
 *(Recomenda-se alterar a senha imediatamente após o primeiro login)*
