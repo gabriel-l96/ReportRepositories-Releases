@@ -4,10 +4,10 @@ Plataforma centralizada para monitoramento de serviços fiscais (SEFAZ), replica
 
 ---
 
-**Última Versão:** `v1.0.52`  
-**Data de Publicação:** 02/12/2026 11:28  
+**Última Versão:** `v1.0.53`  
+**Data de Publicação:** 04/12/2026 11:56  
 
-[⬇️ Baixar Pacote Completo (v1.0.52)](https://github.com/gabriel-l96/ReportRepositories-Releases/releases/download/v1.0.52/ReportRepositories_v1.0.52.zip) · [📋 Histórico de Versões](https://github.com/gabriel-l96/ReportRepositories-Releases/releases)
+[⬇️ Baixar Pacote Completo (v1.0.53)](https://github.com/gabriel-l96/ReportRepositories-Releases/releases/download/v1.0.53/ReportRepositories_v1.0.53.zip) · [📋 Histórico de Versões](https://github.com/gabriel-l96/ReportRepositories-Releases/releases)
 
 ---
 
@@ -59,7 +59,7 @@ Plataforma centralizada para monitoramento de serviços fiscais (SEFAZ), replica
 ---
 
 ## 🛠️ Instalação Rápida
-1. Baixe o pacote `ReportRepositories_v1.0.52.zip` e extraia na máquina de destino.
+1. Baixe o pacote `ReportRepositories_v1.0.53.zip` e extraia na máquina de destino.
 2. Execute `scripts\instalar.bat` como **Administrador**.
 3. Ajuste as conexões e chaves nos arquivos:
    - `C:\ReportRepositories\Api\appsettings.Production.json`
